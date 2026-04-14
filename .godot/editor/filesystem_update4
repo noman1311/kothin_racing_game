@@ -1,0 +1,4 @@
+res://scripts/Game.gd
+res://scripts/GameState.gd
+res://scripts/MiniMaxAI.gd
+res://scripts/MonteCarloAI.gd

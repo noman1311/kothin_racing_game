@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#0d0d1a"/>
+  <rect x="10" y="55" width="108" height="18" rx="3" fill="#1a1a2e"/>
+  <circle cx="35" cy="73" r="12" fill="#111" stroke="#555" stroke-width="3"/>
+  <circle cx="35" cy="73" r="6" fill="#333"/>
+  <circle cx="93" cy="73" r="12" fill="#111" stroke="#555" stroke-width="3"/>
+  <circle cx="93" cy="73" r="6" fill="#333"/>
+  <rect x="20" y="45" width="40" height="16" rx="3" fill="#2196F3"/>
+  <polygon points="55,45 65,50 55,55" fill="#42a5f5"/>
+  <circle cx="35" cy="90" r="12" fill="#111" stroke="#666" stroke-width="3"/>
+  <circle cx="35" cy="90" r="6" fill="#333"/>
+  <circle cx="93" cy="90" r="12" fill="#111" stroke="#666" stroke-width="3"/>
+  <circle cx="93" cy="90" r="6" fill="#333"/>
+  <rect x="68" y="62" width="40" height="16" rx="3" fill="#f44336"/>
+  <polygon points="68,62 58,67 68,72" fill="#ef5350"/>
+  <text x="64" y="30" font-family="Arial" font-size="14" fill="#ffd700" text-anchor="middle" font-weight="bold">AI RACE</text>
+</svg>

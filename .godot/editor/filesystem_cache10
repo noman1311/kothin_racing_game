@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1776193454
+icon.svg::CompressedTexture2D::3603795175149156582::1776192845::1776193455::1::::<><><>0<>0<>89b26ce29e82eb1c33bdd8103d16b9f2<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1776192845::0::1::::<><><>0<>0<><>::
+::res://assets/::1776167430
+::res://scenes/::1776192846
+Game.tscn::PackedScene::-1::1776192846::0::1::::<><><>0<>0<><>::res://scripts/Game.gd
+MainMenu.tscn::PackedScene::-1::1776192845::0::1::::<><><>0<>0<><>::res://scripts/MainMenu.gd
+::res://scripts/::1776192846
+Game.gd::GDScript::1565988580691001518::1776192846::0::1::::<>Node2D<><>0<>0<><>::
+GameState.gd::GDScript::7180276859256542309::1776192846::0::1::::GameState<>RefCounted<><>0<>0<><>::
+MainMenu.gd::GDScript::5450135571242697433::1776192846::0::1::::<>Node2D<><>0<>0<><>::
+MiniMaxAI.gd::GDScript::4818534709062059806::1776192846::0::1::::MiniMaxAI<>RefCounted<><>0<>0<><>::
+MonteCarloAI.gd::GDScript::8642097184953809148::1776192846::0::1::::MonteCarloAI<>RefCounted<><>0<>0<><>::
